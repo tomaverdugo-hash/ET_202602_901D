@@ -27,7 +27,7 @@ def unidad_categoria ():
     if not herramientas:
         print("!Esta categoria no existe¡")
     
-    for Categoria in herramientas:
+    for Categoria in herramientas.items:
         Categoria = herramientas (3) ,bodega (2)
     print("===== !Exito en la busqueda¡ ======")
     print(categoria)
@@ -35,6 +35,28 @@ def unidad_categoria ():
 def busqueda_herramienta ():
     p_min = int(input("Ingresa el precio menor: "))
     p_max = int(input("Ingresa el precio mayor: "))
+
+def agregar_herramienta():
+    print("==== Agregar herramientas ====")
+    if codigo in herramientas:
+        print ("!Este Codigo ya existe¡")
+        return
+    
+    codigo = int(input("Ingresa el codigo de la herramienta: "))
+    nombre = str(input("Ingresa el nombre del herramienta: "))
+    subcategoria = str(input("Ingresa la subcategoria de la herramienta"))
+    marca = str(input("Ingrese la marca de la herramienta: ")).upper() 
+    pais_origen = str(input("Ingrese pais de origen: ")).upper()
+    es_electrica = ("¿La Herramienta es electrica? s/n: ") == s
+    
+    precio = int(input("Ingrese el Precio de la herramienta: "))
+    if precio >= 0:
+        print("!Ingrese un numero mayor a 0¡")
+    
+    unidades = int(input("Ingresa las unidades de la herramienta: "))
+    if unidades >= 0:
+        print("!Ingrese un numero mayor a 0¡")
+
 
 while True:
     print("==== Menu Principal ====")
@@ -49,7 +71,9 @@ while True:
 
     if opcion == 1:
         unidad_categoria()
-    elif opcion == 6:
-        print ("Saliendo....")
-        break
-  
+    elif opcion ==2:
+        busqueda_herramienta()
+    elif opcion ==3:
+        agregar_herramienta()
+    elif opcion ==6: 
+        print("Saliendo......")
